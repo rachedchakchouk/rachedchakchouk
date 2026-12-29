@@ -6,7 +6,9 @@
 
 📍 Ariana, Tunisia · 🌐 [rached-chakchouk.vercel.app](https://rached-chakchouk.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/rached-chakchouk) · ✉️ rached.chakchouk@esprit.tn
 
-🎯 [102 interview questions explained](https://rached-chakchouk.vercel.app/entretien/?lang=en) · 🤖 [JobRadar, my AI job watch](https://rached-chakchouk.vercel.app/jobradar/?lang=en)
+🟢 **Available now** — open to roles in Tunisia, France, Luxembourg and across Europe (open to relocation)
+
+🎯 [150 interview questions explained](https://rached-chakchouk.vercel.app/entretien/?lang=en) · 🤖 [JobRadar, my AI job watch](https://rached-chakchouk.vercel.app/jobradar/?lang=en)
 
 I build **business applications** with **Spring Boot, Angular and PostgreSQL**: an invoicing and stock
 management application, and an HR management and payroll application. I'm comfortable with complex business rules (Tunisian tax regulations,
@@ -22,8 +24,9 @@ I bring both engineering rigor and a strong sense of delivery.
 
 | Role | Company | Period | Highlights |
 |---|---|---|---|
-| Full Stack Engineer – Java & Angular | **Axeane** | Feb 2026 – present | SaaS invoicing and stock management application (Axeane Novia): REST APIs, Tunisian VAT, stamp duty, withholding tax & TEJ XML, Liquibase migrations, JasperReports & HTML-to-PDF (Thymeleaf / Flying Saucer), role-based access rights, AI-assisted development |
+| Full Stack Engineer – Java & Angular | **Axeane** | Feb 2026 – Nov 2026 | SaaS invoicing and stock management application (Axeane Novia): REST APIs, Tunisian VAT, stamp duty, withholding tax & TEJ XML, Liquibase migrations, JasperReports & HTML-to-PDF (Thymeleaf / Flying Saucer), role-based access rights, AI-assisted development |
 | Full Stack Engineer – Java & Angular | **C&A Trade Digital Services** | Aug 2023 – Jan 2026 | Cloud HR management application, HR & Payroll module: contracts, leave, payroll calculation, JasperReports, multitenant Spring Security |
+| Freelance Full Stack Developer – Java & Angular | **Ditriot Consulting** | Aug 2022 – Jul 2023 | Internal HR platform built on microservices, continued after my final-year project there (Feb – Jul 2022): Spring Boot, Angular, Spring Security, Jenkins, SonarQube |
 | Technical Project Manager | **SHILDOM Tunisie** | 2013 – 2018 | Security & network projects, team of 5–10 technicians, budgets, reporting & KPIs |
 
 🎓 Software Engineering degree — **ESPRIT** (2022)
@@ -62,14 +65,31 @@ I bring both engineering rigor and a strong sense of delivery.
 
 ---
 
-## 📌 Featured projects
+## 🚀 Live demos
+
+Personal full stack projects, usable online with fictitious data. Source code is private; I'm happy to walk through it in an interview.
+Free hosting: the first load can take one to two minutes.
+
+| Demo | What it does | Stack |
+|---|---|---|
+| [Jirani](https://jirani-demo.onrender.com) | Condominium management: complaints tracked like tickets, real-time messaging, open finances, elections | Java 17, Spring Boot 3.5, WebSocket, PostgreSQL, Elasticsearch, Angular 22 |
+| [Karhabti Parts](https://karhabti-demo.onrender.com) | Multi-store marketplace for car spare parts, with a back-office for each shop | Java 21, Spring Boot 3.5, Spring Security (JWT), PostgreSQL, Flyway, Angular 21 |
+| [Omori](https://omori-demo.onrender.com) | Rental management (homes and vehicles): planning, bookings, payments, finances | Java 17, Spring Boot 3.5, Angular 22, PWA, Capacitor, Electron |
+| [Numida](https://numida-demo.onrender.com) | Food guide for Tunisia, web and mobile, in French, English and Arabic | Java 17, Spring Boot 3.5, PostgreSQL, Angular 22, Capacitor |
+
+More projects, with screenshots: [rached-chakchouk.vercel.app](https://rached-chakchouk.vercel.app).
+
+---
+
+## 📌 Public repositories
 
 | Project | Description | Stack |
 |---|---|---|
 | [rached-chakchouk-portfolio](https://github.com/rachedchakchouk/rached-chakchouk-portfolio) | My bilingual portfolio (FR / EN) — [live](https://rached-chakchouk.vercel.app) | HTML, CSS, JS, Vercel |
+| [Atelier](https://github.com/rachedchakchouk/atelier) | Desktop workbench for Java / Angular developers: project launcher, network ports and Git repositories in one app — [Windows installer](https://github.com/rachedchakchouk/atelier/releases/latest) | Electron, Angular, Spring Boot 3.5, Java 17 |
 | [CollaboratorBook](https://github.com/rachedchakchouk/CollaboratorBook_FRONT) | End-of-studies project (Ditriot Consulting): internal social network & HR platform — Angular front + Spring Boot microservices ([backend](https://github.com/rachedchakchouk/CollaboratorBook_BACK)) | Angular, Spring Boot, Spring Cloud, JWT, MySQL |
-| [Timesheet_DevOps](https://github.com/rachedchakchouk/Timesheet_DevOps) | Spring Boot REST API shipped through a Jenkins → SonarQube → Nexus → Docker pipeline | Java, Spring Boot, MySQL, Jenkins, Docker |
-| [SocialNetwork-ParentsKindergartens](https://github.com/rachedchakchouk/SocialNetwork-ParentsKindergartens) | Backend of a social network for parents and kindergartens (30+ JPA entities) | Java, Spring Boot, JPA, MySQL |
+| [Timesheet_DevOps](https://github.com/rachedchakchouk/Timesheet_DevOps) | Team project (ESPRIT, fork): Spring Boot REST API shipped through a Jenkins → SonarQube → Nexus → Docker pipeline | Java, Spring Boot, MySQL, Jenkins, Docker |
+| [SocialNetwork-ParentsKindergartens](https://github.com/rachedchakchouk/SocialNetwork-ParentsKindergartens) | Team project (ESPRIT): backend of a social network for parents and kindergartens (24 JPA entities) | Java, Spring Boot, JPA, MySQL |
 | [open-library-explorer](https://github.com/rachedchakchouk/open-library-explorer) | Book search app on the Open Library API, with unit tests | Next.js, React, Tailwind, Jest |
 
 ---
